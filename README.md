@@ -38,7 +38,7 @@ wireguard — всё, что поддерживает mihomo).
    Снимите с архива пометку «из интернета» (иначе Windows спрашивает подтверждение на каждый скрипт):
 
    ```bash
-   powershell Unblock-File MihomoService-v0.2.2.zip
+   powershell Unblock-File MihomoService-v0.2.3.zip
    ```
 
    Распакуйте, например, в `C:\Program Files\MihomoService`.
